@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="style.css">
+  
+  <title>Dynamic Quote Generator – Sync & Conflicts</title>
+  </head>
+<body>
+  <h1>Dynamic Quote Generator</h1>
+
+  <!-- Filter & Actions -->
+  <div id="controls">
+    <label for="categoryFilter">Filter:</label>
+    <select id="categoryFilter"></select>
+    <button id="newQuote">Show Random Quote</button>
+    <button id="exportBtn">Export Quotes (JSON)</button>
+    <input type="file" id="importFile" accept=".json" />
+  </div>
+
+  <!-- Display -->
+  <div id="quoteDisplay">Click "Show Random Quote" to see one!</div>
+
+  <!-- Add Quote -->
+  <div class="quote-form">
+    <input id="newQuoteText" type="text" placeholder="Enter a new quote"/>
+    <input id="newQuoteCategory" type="text" placeholder="Enter quote category"/>
+    <button id="addQuoteBtn">Add Quote</button>
+  </div>
+
+  <!-- Sync Bar -->
+  <div id="syncBar" style="margin-top: 16px;">
+    <button id="syncNow">Sync Now</button>
+    <div id="status" class="muted">Idle. Auto-sync every 15s.</div>
+  </div>
+
+  <!-- Conflicts -->
+  <div id="conflicts"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

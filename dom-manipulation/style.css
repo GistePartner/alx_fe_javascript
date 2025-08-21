@@ -1,0 +1,15 @@
+body { font-family: Arial, sans-serif; padding: 20px; background: #f4f4f9; }
+    h1 { text-align: center; }
+    #controls, .quote-form, #syncBar { display: flex; gap: 10px; flex-wrap: wrap; }
+    #quoteDisplay { margin: 16px 0; padding: 14px; background: #fff; border-left: 4px solid #007bff; min-height: 60px; }
+    select, input, button { padding: 8px; }
+    button { cursor: pointer; border: none; border-radius: 6px; }
+    #newQuote { background: #007bff; color: white; }
+    #addQuoteBtn { background: #28a745; color: white; }
+    #exportBtn { background: #6c757d; color: white; }
+    #syncNow { background: #0d6efd; color: white; }
+    #status { font-size: 0.95rem; padding: 8px 12px; border-radius: 6px; background: #eef5ff; }
+    #conflicts { margin-top: 14px; }
+    .conflict { background: #fff8e1; border: 1px solid #ffe58f; padding: 10px; border-radius: 6px; margin: 8px 0; }
+    .conflict button { background: #ff6b6b; color: #fff; }
+    .muted { opacity: 0.8; }
